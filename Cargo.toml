@@ -1,0 +1,27 @@
+[package]
+name = "file-sync"
+version = "0.1.0"
+edition = "2021"
+description = "Inventory, compare, and copy file trees"
+license = "MIT"
+
+[lib]
+name = "file_sync"
+path = "src/lib.rs"
+
+[[bin]]
+name = "file-sync"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "=1.0.86"
+chrono = "=0.4.38"
+clap = { version = "=4.5.4", features = ["derive"] }
+inquire = "=0.7.5"
+serde = { version = "=1.0.203", features = ["derive"] }
+serde_json = "=1.0.117"
+sha2 = "=0.10.8"
+walkdir = "=2.5.0"
+
+[dev-dependencies]
+tempfile = "=3.10.1"
